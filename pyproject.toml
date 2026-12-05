@@ -48,7 +48,7 @@ pillow = "^13.0.0"
 python-dotenv = "^1.2.4"
 pytz = "^2026.5"
 sentry-sdk = "^3.0.1"
-uvicorn = {extras = ["standard"], version = "^0.54.0"}
+uvicorn = {extras = ["standard"], version = "^0.55.0"}
 uvicorn-worker = "^0.4.0"
 
 [tool.poetry.group.dev.dependencies]
