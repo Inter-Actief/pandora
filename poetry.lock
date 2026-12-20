@@ -673,14 +673,14 @@ files = [
 
 [[package]]
 name = "croniter"
-version = "7.0.0"
+version = "8.0.0"
 description = "croniter provides iteration for datetime object with cron like format"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "croniter-7.0.0-py3-none-any.whl", hash = "sha256:92090bce3cef195a037a46b78430c4cdd6250e90671d9d7dcd9e486147daaca4"},
-    {file = "croniter-7.0.0.tar.gz", hash = "sha256:a0b2568303c774f6a4ea2d4ce2e72b1ee911029c7070d64a1befe05cdb107f5a"},
+    {file = "croniter-8.0.0-py3-none-any.whl", hash = "sha256:db08329d111d4f2d1e9265427430f3f885336d97fdf82635c9913e8fabc651bf"},
+    {file = "croniter-8.0.0.tar.gz", hash = "sha256:ab1609fab7e4f2f79c20d0ec1c4cd498d757171fd0408901b1ee4e5839073cb7"},
 ]
 
 [package.dependencies]
@@ -2694,4 +2694,4 @@ testing = ["coverage[toml]", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14.0"
-content-hash = "d73a30d5d789e5f93cc9747cfda1b48b9500dc345bfdfda35acfc410e6ec352b"
+content-hash = "664e1cd238f1d8c744b04a0ce089ef4034d70b1bb85dda9e2f3be0ea53793f5e"
